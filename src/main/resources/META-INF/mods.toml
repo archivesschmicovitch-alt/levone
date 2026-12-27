@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="voronoiworld"
+version="1.0.0"
+displayName="Voronoi World"
+description='''Monde en cellules Voronoi séparées par des rivières et des lisières.'''
+
+[[dependencies.voronoiworld]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.voronoiworld]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.voronoiworld]]
+modId="biomesoplenty"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

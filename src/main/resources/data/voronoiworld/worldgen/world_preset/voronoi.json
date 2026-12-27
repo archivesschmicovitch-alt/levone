@@ -1,0 +1,219 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "minecraft:overworld",
+      "generator": {
+        "type": "voronoiworld:voronoi",
+        "biome_source": {
+          "type": "voronoiworld:voronoi",
+          "cell_size": 1600,
+          "biomes": {
+            "ocean_warm": [
+              "minecraft:warm_ocean",
+              "minecraft:lukewarm_ocean"
+            ],
+            "ocean_temperate": [
+              "minecraft:ocean",
+              "minecraft:deep_ocean"
+            ],
+            "ocean_cold": [
+              "minecraft:cold_ocean",
+              "minecraft:frozen_ocean"
+            ],
+            "beach": [
+              "minecraft:beach"
+            ],
+            "beach_cold": [
+              "minecraft:snowy_beach"
+            ],
+            "river": [
+              "minecraft:river"
+            ],
+            "river_cold": [
+              "minecraft:frozen_river"
+            ],
+            "edge_temperate": [
+              "minecraft:forest",
+              "minecraft:birch_forest",
+              "minecraft:dark_forest",
+              "biomesoplenty:seasonal_forest",
+              "biomesoplenty:maple_woods",
+              "biomesoplenty:woodland",
+              "biomesoplenty:mediterranean_forest",
+              "biomesoplenty:coniferous_forest",
+              "biomesoplenty:redwood_forest"
+            ],
+            "edge_cold": [
+              "minecraft:taiga",
+              "minecraft:snowy_taiga",
+              "minecraft:old_growth_spruce_taiga",
+              "biomesoplenty:coniferous_forest",
+              "biomesoplenty:snowy_coniferous_forest",
+              "biomesoplenty:snowy_maple_woods"
+            ],
+            "edge_arid": [
+              "minecraft:forest",
+              "minecraft:savanna",
+              "biomesoplenty:mediterranean_forest",
+              "biomesoplenty:wooded_scrubland",
+              "biomesoplenty:woodland"
+            ],
+            "plains": [
+              "minecraft:plains",
+              "minecraft:sunflower_plains",
+              "biomesoplenty:field",
+              "biomesoplenty:pasture",
+              "biomesoplenty:prairie"
+            ],
+            "meadow": [
+              "minecraft:meadow",
+              "minecraft:flower_forest",
+              "biomesoplenty:lavender_field",
+              "biomesoplenty:orchard",
+              "biomesoplenty:clover_patch"
+            ],
+            "steppe": [
+              "minecraft:savanna",
+              "minecraft:plains",
+              "biomesoplenty:shrubland",
+              "biomesoplenty:dryland",
+              "biomesoplenty:prairie",
+              "biomesoplenty:lush_savanna",
+              "biomesoplenty:scrubland",
+              "biomesoplenty:rocky_shrubland"
+            ],
+            "marsh": [
+              "minecraft:swamp",
+              "minecraft:mangrove_swamp",
+              "biomesoplenty:marsh",
+              "biomesoplenty:wetland",
+              "biomesoplenty:bog",
+              "biomesoplenty:bayou"
+            ],
+            "forest": [
+              "minecraft:forest",
+              "minecraft:birch_forest",
+              "minecraft:dark_forest",
+              "minecraft:jungle",
+              "biomesoplenty:seasonal_forest",
+              "biomesoplenty:maple_woods",
+              "biomesoplenty:redwood_forest",
+              "biomesoplenty:old_growth_woodland",
+              "biomesoplenty:mystic_grove",
+              "biomesoplenty:ominous_woods",
+              "biomesoplenty:rainforest",
+              "biomesoplenty:aspen_glade"
+            ],
+            "taiga": [
+              "minecraft:taiga",
+              "minecraft:old_growth_pine_taiga",
+              "biomesoplenty:coniferous_forest",
+              "biomesoplenty:fir_clearing",
+              "biomesoplenty:muskeg",
+              "biomesoplenty:dead_forest"
+            ],
+            "snowy": [
+              "minecraft:snowy_plains",
+              "minecraft:ice_spikes",
+              "biomesoplenty:tundra",
+              "biomesoplenty:snowy_fir_clearing",
+              "biomesoplenty:snowy_coniferous_forest"
+            ],
+            "cherry": [
+              "minecraft:cherry_grove",
+              "biomesoplenty:snowblossom_grove"
+            ],
+            "desert": [
+              "minecraft:desert",
+              "biomesoplenty:cold_desert",
+              "biomesoplenty:lush_desert"
+            ],
+            "badlands": [
+              "minecraft:badlands",
+              "minecraft:eroded_badlands",
+              "biomesoplenty:wasteland"
+            ],
+            "canyon_desert": [
+              "minecraft:desert",
+              "biomesoplenty:lush_desert"
+            ],
+            "canyon_badlands": [
+              "minecraft:badlands",
+              "minecraft:wooded_badlands"
+            ],
+            "canyon_plains": [
+              "minecraft:plains",
+              "biomesoplenty:prairie",
+              "biomesoplenty:field"
+            ],
+            "mesa_desert": [
+              "minecraft:desert",
+              "biomesoplenty:lush_desert",
+              "biomesoplenty:dryland"
+            ],
+            "mesa_badlands": [
+              "minecraft:badlands",
+              "minecraft:wooded_badlands"
+            ],
+            "mesa_plains": [
+              "minecraft:plains",
+              "minecraft:savanna",
+              "biomesoplenty:prairie",
+              "biomesoplenty:shrubland"
+            ],
+            "valley": [
+              "minecraft:meadow",
+              "minecraft:plains",
+              "minecraft:flower_forest",
+              "biomesoplenty:field",
+              "biomesoplenty:highland",
+              "biomesoplenty:orchard"
+            ],
+            "mountain_base": [
+              "minecraft:meadow",
+              "minecraft:forest",
+              "minecraft:taiga",
+              "biomesoplenty:highland",
+              "biomesoplenty:fir_clearing",
+              "biomesoplenty:jade_cliffs"
+            ],
+            "mountain_slope": [
+              "minecraft:windswept_hills",
+              "minecraft:grove",
+              "minecraft:windswept_forest",
+              "biomesoplenty:crag",
+              "biomesoplenty:highland"
+            ],
+            "mountain_peak": [
+              "minecraft:jagged_peaks",
+              "minecraft:stony_peaks",
+              "minecraft:frozen_peaks",
+              "minecraft:snowy_slopes"
+            ]
+          }
+        }
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "settings": "minecraft:nether",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        }
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "settings": "minecraft:end",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        }
+      }
+    }
+  }
+}
